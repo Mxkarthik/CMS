@@ -39,6 +39,7 @@ passport.use(
                         return done(null, false);
                     }
 
+                    console.log("Creating user with role:", "SUPER_ADMIN");
                     const firstAdmin = await User.create({
                         name,
                         email,
