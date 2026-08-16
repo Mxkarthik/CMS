@@ -19,6 +19,9 @@ const publicRoutes    = require("./routes/publicRoutes");
 
 const app = express();
 
+const dns = require("dns");
+dns.setServers(["8.8.8.8", "8.8.4.4"]);
+
 connectDatabase();
 
 app.use(
