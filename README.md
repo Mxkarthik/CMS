@@ -4,3 +4,5 @@ Building A CMS ( Content Management System)
 npm install passport passport-google-oauth20 jsonwebtoken cookie-parser
 
 Backend for CMS and Frontend compelted
+
+can manage 
